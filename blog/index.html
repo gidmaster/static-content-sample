@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <title>Блог - Kubernetes Web</title>
-    <link rel="stylesheet" href="/css/style.css">
+    <link rel="stylesheet" href="../css/style.css">
 </head>
 <body>
     <div class="container">
@@ -16,6 +16,7 @@
             <article style="background: white; padding: 25px; border-radius: 10px; margin-bottom: 20px;">
                 <h2>Загрузка контента из Git в Kubernetes</h2>
                 <p>Этот контент был загружен из Git репозитория с помощью init container.</p>
+                <p><strong>Текущий порт:</strong> <span id="blog-port"></span></p>
                 <p><strong>Преимущества подхода:</strong></p>
                 <ul>
                     <li>Версионность контента</li>
@@ -25,8 +26,14 @@
                 </ul>
             </article>
             
-            <a href="/" class="btn">← На главную</a>
+            <a href="../" class="btn">← На главную</a>
         </main>
     </div>
+    
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            document.getElementById('blog-port').textContent = window.location.port || '80';
+        });
+    </script>
 </body>
 </html>

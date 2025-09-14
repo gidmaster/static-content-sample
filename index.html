@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Kubernetes Web Server</title>
-    <link rel="stylesheet" href="/css/style.css">
+    <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
     <div class="container">
@@ -34,22 +34,23 @@
                 <div class="status-info">
                     <p><strong>Время запуска:</strong> <span id="uptime"></span></p>
                     <p><strong>Hostname:</strong> <span id="hostname"></span></p>
+                    <p><strong>Текущий URL:</strong> <span id="current-url"></span></p>
                     <p><strong>Источник:</strong> Git репозиторий</p>
                 </div>
             </section>
             
             <nav class="links">
-                <a href="/api/status" class="btn">API Status</a>
-                <a href="/blog" class="btn">Блог</a>
-                <a href="/health" class="btn">Health Check</a>
+                <a href="api/status.json" class="btn">API Status</a>
+                <a href="blog/" class="btn">Блог</a>
+                <a href="health" class="btn">Health Check</a>
             </nav>
         </main>
         
         <footer>
-            <p>Версия: 1.0.0 | Контент из Git</p>
+            <p>Версия: 1.0.0 | Контент из Git | Port: <span id="current-port">80</span></p>
         </footer>
     </div>
     
-    <script src="/js/script.js"></script>
+    <script src="js/script.js"></script>
 </body>
 </html>
