@@ -1,0 +1,10 @@
+{
+    "status": "success",
+    "message": "Web server is running with content from Git",
+    "version": "1.0.0",
+    "endpoints": [
+        "/api/status",
+        "/health",
+        "/blog"
+    ]
+}
